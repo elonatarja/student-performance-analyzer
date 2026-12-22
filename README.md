@@ -39,7 +39,7 @@ dayOne/
 Clone the repository and enter the project folder:
 
 ```bash
-git clone https://github.com/elonaelon000/dayOne.git
+git clone https://github.com/elonatarja/student-performance-analyzer.git dayOne
 cd dayOne
 ```
 
