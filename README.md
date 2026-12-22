@@ -44,7 +44,7 @@ student-performance-analyzer/
 Clone the repository and enter the project folder:
 
 ```bash
-git clone https://github.com/elonaelon000/student-performance-analyzer.git
+git clone https://github.com/elonatarja/student-performance-analyzer.git
 cd student-performance-analyzer
 ```
 
